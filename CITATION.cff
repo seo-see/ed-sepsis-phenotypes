@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this model or code, please cite the article below."
+title: "ED sepsis phenotypes"
+type: software
+authors:
+  - family-names: Seo
+    given-names: Junhyuk
+  - family-names: Oh
+    given-names: Namkee
+  - family-names: Suh
+    given-names: Gee Young
+  - family-names: Lim
+    given-names: Chae-Man
+  - family-names: Cha
+    given-names: Won Chul
+  - family-names: Ko
+    given-names: Ryoung-Eun
+license: MIT
+preferred-citation:
+  type: article
+  title: "Phenotyping Sepsis at Emergency Department Presentation Using Early Clinical Data: A Multicenter Cohort Study"
+  authors:
+    - family-names: Seo
+      given-names: Junhyuk
+    - family-names: Oh
+      given-names: Namkee
+    - family-names: Suh
+      given-names: Gee Young
+    - family-names: Lim
+      given-names: Chae-Man
+    - family-names: Cha
+      given-names: Won Chul
+    - family-names: Ko
+      given-names: Ryoung-Eun
+  journal: Shock
+  year: 2027
+  month: 1
+  volume: 67
+  issue: 1
+  start: 64
+  end: 77
+  doi: 10.1097/SHK.0000000000002921
+  identifiers:
+    - type: other
+      value: "PMID:42551418"
+    - type: other
+      value: "PMCID:PMC13860749"

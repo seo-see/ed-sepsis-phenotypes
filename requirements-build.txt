@@ -1,0 +1,6 @@
+# Extra dependencies for build_phenotype_model.py and the tests.
+-r requirements.txt
+scikit-learn>=1.5  # verified with 1.5.2 (original fit) and 1.10.0
+openpyxl>=3.1      # registry .xlsx exports
+msoffcrypto-tool>=5  # only to open encrypted registry .xlsx exports
+pytest>=8
