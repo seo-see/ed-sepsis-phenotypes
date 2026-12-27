@@ -1,5 +1,7 @@
 # ED sepsis phenotypes
 
+[![Paper](https://img.shields.io/badge/Paper-Shock-blue)](https://doi.org/10.1097/SHK.0000000000002921)
+
 Phenotype model and code for:
 
 > Seo J, Oh N, Suh GY, Lim CM, Cha WC, Ko RE. Phenotyping Sepsis at Emergency Department Presentation Using Early Clinical Data: A Multicenter Cohort Study. *Shock*. 2027;67(1):64–77. doi:[10.1097/SHK.0000000000002921](https://doi.org/10.1097/SHK.0000000000002921)
